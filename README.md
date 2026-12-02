@@ -1,3 +1,5 @@
+<p align="center"><b>Building a product on this template?</b> <a href="https://www.wednesday.is/mcp/?utm_source=github&utm_medium=alfred-in-flutter_template">Alfred</a>, the free AI Wednesday used to grow its own products, plugs into Claude Code, Cursor or Codex and gets your product live, paying and growing. <a href="https://github.com/wednesday-solutions/alfred">See what it does →</a></p>
+
 
 
 <img align="left" src="flutter_template_github.svg" width="480" height="440" />
